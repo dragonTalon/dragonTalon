@@ -5,7 +5,7 @@
   <img src="./assets/night-desk.gif" width="960" alt="月夜，穿连帽衫的橘色小龙捧着热咖啡坐在三块屏幕前，窗外掠过一颗流星。">
 </picture>
 
-杭州，窗边这张桌子是我的。
+**AI Coding 大星球**，窗边这张桌子是我的。
 
 <img src="./assets/browser.png" width="24" alt="">&nbsp; **[Browser Assistant](https://github.com/dragonTalon/dsh-browser-assistant)**　把当前 Chrome 标签页接给 DeepSeek Harness，看到哪儿就问到哪儿。
 
